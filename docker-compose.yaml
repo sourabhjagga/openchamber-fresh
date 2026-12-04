@@ -22,8 +22,8 @@ services:
       - ./data/opencode/config:/home/openchamber/.config/opencode
       - ./data/ssh:/home/openchamber/.ssh
       - ./workspaces:/home/openchamber/workspaces
-      - ./data/opencode/npm-global:/home/openchamber/.npm-global
-      - ./data/opencode/opencodereview:/home/openchamber/.opencodereview
+      - ./data/opencode/config/_persist/npm-global:/home/openchamber/.npm-global
+      - ./data/opencode/config/_persist/opencodereview:/home/openchamber/.opencodereview
 
     environment:
       # Docker binds OpenChamber to 0.0.0.0 for port mapping, so UI auth is required.
